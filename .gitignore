@@ -1,0 +1,6 @@
+artifacts/
+bin/
+obj/
+.env*
+.DS_Store
+*.user

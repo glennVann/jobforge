@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>0.1.0-preview.4</Version>
+    <Authors>JobForge contributors</Authors>
+    <PackageId>JobForge</PackageId>
+    <Title>JobForge</Title>
+    <Description>JobForge runs background jobs in ASP.NET Core with persistent MariaDB queues. Run jobs immediately, delay them, or schedule them with cron. Automatic retries, configurable history retention, health checks, and an optional dashboard help you manage jobs in production.</Description>
+    <PackageTags>aspnetcore;dotnet;background-jobs;job-scheduler;mariadb;cron;queue;workers;retries;health-checks</PackageTags>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/glennVann/jobforge</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="schema.sql" />
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="MySqlConnector" Version="3.1.0" />
+    <PackageReference Include="Cronos" Version="0.11.1" />
+  </ItemGroup>
+
+</Project>
